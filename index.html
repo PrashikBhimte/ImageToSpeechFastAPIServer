@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image to Audio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📷 Image to Audio Converter 🔊</h1>
+        <p>Upload an image, and the server will read the text back to you.</p>
+        
+        <input type="file" id="fileInput" accept="image/*">
+        
+        <button id="uploadButton">Convert to Audio</button>
+        
+        <p id="status"></p>
+        
+        <audio id="audioPlayer" controls style="display:none;"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
