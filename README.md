@@ -10,3 +10,4 @@
   `python server.py`
 
 Server would run locally on http://localhost:8000/
+and final endpoint will : http://localhost:8000/image-to-audio/
